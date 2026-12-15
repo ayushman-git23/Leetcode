@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/ayushman-git23/Leetcode/tree/master/0001-two-sum) |
 | [0053-maximum-subarray](https://github.com/ayushman-git23/Leetcode/tree/master/0053-maximum-subarray) |
+| [0066-plus-one](https://github.com/ayushman-git23/Leetcode/tree/master/0066-plus-one) |
 | [0485-max-consecutive-ones](https://github.com/ayushman-git23/Leetcode/tree/master/0485-max-consecutive-ones) |
 | [0566-reshape-the-matrix](https://github.com/ayushman-git23/Leetcode/tree/master/0566-reshape-the-matrix) |
 | [0832-flipping-an-image](https://github.com/ayushman-git23/Leetcode/tree/master/0832-flipping-an-image) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/ayushman-git23/Leetcode/tree/master/0066-plus-one) |
 | [0989-add-to-array-form-of-integer](https://github.com/ayushman-git23/Leetcode/tree/master/0989-add-to-array-form-of-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/ayushman-git23/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/ayushman-git23/Leetcode/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
