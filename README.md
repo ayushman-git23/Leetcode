@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/ayushman-git23/Leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0066-plus-one](https://github.com/ayushman-git23/Leetcode/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/ayushman-git23/Leetcode/tree/master/0073-set-matrix-zeroes) |
+| [0075-sort-colors](https://github.com/ayushman-git23/Leetcode/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/ayushman-git23/Leetcode/tree/master/0189-rotate-array) |
 | [0238-product-of-array-except-self](https://github.com/ayushman-git23/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0485-max-consecutive-ones](https://github.com/ayushman-git23/Leetcode/tree/master/0485-max-consecutive-ones) |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ayushman-git23/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/ayushman-git23/Leetcode/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/ayushman-git23/Leetcode/tree/master/0189-rotate-array) |
 | [0832-flipping-an-image](https://github.com/ayushman-git23/Leetcode/tree/master/0832-flipping-an-image) |
 ## Bit Manipulation
@@ -99,4 +101,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/ayushman-git23/Leetcode/tree/master/3894-traffic-signal-color) |
+## Sorting
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/ayushman-git23/Leetcode/tree/master/0075-sort-colors) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/ayushman-git23/Leetcode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/ayushman-git23/Leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
